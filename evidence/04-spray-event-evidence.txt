@@ -1,0 +1,29 @@
+DAY 1 - PASSWORD SPRAY EVENT EVIDENCE
+Date: 2026-08-17
+Lab source IP: 192.168.232.146 (Kali)
+Target: CYBER-DC01 / 192.168.232.144
+
+Observed Event ID 4625 sequence:
+
+16:22:10 - cyberuser01 - 192.168.232.146 - LogonType 3 - KALI - NTLM
+16:22:22 - cyberuser02 - 192.168.232.146 - LogonType 3 - KALI - NTLM
+16:22:36 - cyberuser03 - 192.168.232.146 - LogonType 3 - KALI - NTLM
+16:22:52 - cyberuser04 - 192.168.232.146 - LogonType 3 - KALI - NTLM
+16:23:08 - cyberuser05 - 192.168.232.146 - LogonType 3 - KALI - NTLM
+
+Each event:
+Event ID: 4625
+Status: 0xc000006d
+SubStatus: 0xc000006a
+Logon Type: 3
+Authentication Package: NTLM
+Workstation: KALI
+Source IP: 192.168.232.146
+
+Interpretation:
+A single source generated failed network authentication attempts against five
+separate lab accounts in approximately 58 seconds. This is consistent with
+a password-spraying pattern in this controlled lab.
+
+Note: The exercise was performed only against the user's isolated lab VMs and
+lab accounts. No production credentials were targeted.

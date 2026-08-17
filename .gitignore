@@ -1,0 +1,8 @@
+*.iso
+*.vmdk
+*.vmem
+*.nvram
+*.lck/
+*.log
+Thumbs.db
+.DS_Store
