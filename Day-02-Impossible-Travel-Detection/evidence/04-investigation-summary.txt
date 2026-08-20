@@ -1,0 +1,10 @@
+DAY 2 EVIDENCE — IMPOSSIBLE TRAVEL DETECTION
+
+Controlled lab results:
+cyberuser01: Lagos -> London, 30 minutes -> IMPOSSIBLE TRAVEL ALERT
+cyberuser03: Lagos -> New York, 15 minutes -> IMPOSSIBLE TRAVEL ALERT
+cyberuser05: Lagos -> London, 20 minutes, VPN -> POSSIBLE VPN FALSE POSITIVE
+
+Detection threshold: 2 hours.
+
+Note: City/country values are controlled lab data. The IPs are training values and are not presented as proof of actual geolocation.
