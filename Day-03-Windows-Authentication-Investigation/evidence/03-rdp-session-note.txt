@@ -1,0 +1,1 @@
+Optional evidence: add a screenshot of the RDP desktop session here if desired. The two included PNGs document the Windows 4624/Logon Type 10 event and the PowerShell detection result.

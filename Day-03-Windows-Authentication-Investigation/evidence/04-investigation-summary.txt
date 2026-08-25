@@ -1,0 +1,20 @@
+DAY 3 EVIDENCE SUMMARY
+======================
+
+Controlled activity:
+Main Windows workstation -> RDP -> CYBER-DC01
+
+Successful authentication:
+Event ID: 4624
+User: cyberuser02
+Time: 08/25/2026 15:11:04
+Logon Type: 10
+Authentication: Negotiate
+Source IP: 192.168.232.1
+Workstation: CYBER-DC01
+
+Interpretation:
+Successful RemoteInteractive authentication associated with RDP.
+
+The screenshots in this folder were captured during the controlled
+lab investigation.
